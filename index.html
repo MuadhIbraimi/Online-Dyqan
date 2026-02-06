@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dyqani Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <h1 id="title">Produktet tona</h1>
+    <div class="lang-switch">
+      <button id="btnSq" onclick="setLang('sq')" class="active">Shqip</button>
+      <button id="btnMk" onclick="setLang('mk')">MK</button>
+    </div>
+  </div>
+  <p id="subtitle">Zgjidh produktin dhe dërgo porosinë</p>
+  <p class="shipping" id="shippingText">📦 Maqedoni: 150 den | Shqipëri & Kosovë: 5€</p>
+</header>
+
+<section class="products">
+
+  <div class="product" onclick="openModal(1)">
+    <img src="image/Kamin.png" alt="Kamin">
+    <h3 id="p1">Dekorative Kamin</h3>
+    <p>599 den</p>
+    <button class="orderBtn" onclick="event.stopPropagation(); selectProduct(1)">Porosit</button>
+  </div>
+
+  <div class="product" onclick="openModal(2)">
+    <img src="image/IMG_3348.jpeg" alt="Tavolinë">
+    <h3 id="p2">Tavolinë</h3>
+    <p>699 den</p>
+    <button class="orderBtn" onclick="event.stopPropagation(); selectProduct(2)">Porosit</button>
+  </div>
+
+  <div class="product" onclick="openModal(3)">
+    <img src="image/Peme.png" alt="Organizues">
+    <h3 id="p3">Organizues</h3>
+    <p>2300 den</p>
+    <button class="orderBtn" onclick="event.stopPropagation(); selectProduct(3)">Porosit</button>
+  </div>
+
+  <div class="product" onclick="openModal(4)">
+  <img src="image/Dekorativ llamb 3d.png" alt="Dekorativ Llambe 3D">
+  <h3 id="p4">Dekorativ Llambe 3D</h3>
+  
+  <!-- Çmimet -->
+  <p id="price4_1">1 cope 299 den</p>
+  <p id="price4_2">2 cope 450 den</p>
+
+  <button class="orderBtn" onclick="event.stopPropagation(); selectProduct(4)">Porosit</button>
+</div>
+
+
+  <div class="product" onclick="openModal(5)">
+    <img src="image/IMG_3354.jpeg" alt="Varëse Rroba">
+    <h3 id="p5">Varëse Rroba</h3>
+    <p>799 den</p>
+    <button class="orderBtn" onclick="event.stopPropagation(); selectProduct(5)">Porosit</button>
+  </div>
+
+  <div class="product" onclick="openModal(6)">
+    <img src="image/zbardhim.png" alt="Produkt Zbardhim">
+    <h3 id="p6">Produkt Zbardhim</h3>
+    <p>1+1 gratis 450 den</p>
+    <button class="orderBtn" onclick="event.stopPropagation(); selectProduct(6)">Porosit</button>
+  </div>
+
+</section>
+
+<section class="order">
+  <h2 id="orderTitle">Formulari i Porosisë</h2>
+
+  <form id="orderForm">
+    <input type="text" name="emri" id="nameInput" placeholder="Emri" required>
+    <input type="number" name="kontakti" id="phoneInput" placeholder="Kontakti" required>
+    <input type="text" name="adresa" id="addressInput" placeholder="Adresa" required>
+    <input type="text" name="produkti" id="produktInput" placeholder="Produkti" readonly required>
+    <input type="number" name="sasia" value="1" min="1" required>
+    <button type="submit" id="sendBtn">Dërgo Porosinë</button>
+  </form>
+
+  <p id="successMsg" style="color:green; display:none;">✅ Porosia u dërgua me sukses!</p>
+</section>
+
+<!-- MODAL GALERI -->
+<div id="modal" class="modal">
+  <span class="close" onclick="closeModal()">×</span>
+  <img id="modalImg">
+  <p id="modalDesc"></p>
+  <div class="controls">
+    <button onclick="prevImg()">◀</button>
+    <button onclick="nextImg()">▶</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+// Përditëso produktin me çmim të zgjedhur në dropdown
+function updateProductPrice(id){
+  const dropdown = document.getElementById("priceSelect"+id);
+  const selectedPrice = dropdown.value;
+  document.getElementById("produktInput").value = products[id][currentLang].name + " (" + selectedPrice + ")";
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+

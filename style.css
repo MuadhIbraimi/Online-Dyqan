@@ -1,0 +1,210 @@
+/* ======================
+   RESET & BODY
+====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fdf6e3; /* krem i lehtë si sfond */
+  color: #5b4636; /* ngjyrë kafe e ngrohtë për tekstin */
+}
+
+/* ======================
+   HEADER
+====================== */
+header {
+  background-color: #f8efe0; /* header krem pastel */
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #e6d6c2;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+  color: #7a5c48; /* kafe e ngrohtë për titullin */
+}
+
+header p {
+  margin: 5px 0;
+  color: #8b6f5b;
+}
+
+.lang-switch button {
+  padding: 5px 10px;
+  margin: 0 5px;
+  border: none;
+  background-color: #e6d6c2; /* butona krem */
+  color: #5b4636;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.lang-switch button.active {
+  background-color: #d4bfa3; /* pak më e errët kur është aktive */
+  color: #fff;
+}
+
+/* ======================
+   PRODUKTET
+====================== */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+.product {
+  background-color: #fff6ee; /* produktet krem të lehtë */
+  border: 1px solid #e6d6c2;
+  border-radius: 10px;
+  width: 200px;
+  text-align: center;
+  padding: 15px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product h3 {
+  margin: 10px 0;
+  color: #7a5c48;
+}
+
+.product p {
+  margin: 5px 0;
+  color: #8b6f5b;
+}
+
+/* ======================
+   BUTONI POROSIT
+====================== */
+.orderBtn {
+  background-color: #d4bfa3; /* buton krem pastel */
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.orderBtn:hover {
+  background-color: #b89b7b; /* pak më e errët kur hover */
+}
+
+/* ======================
+   FORMULARI
+====================== */
+.order {
+  background-color: #f8efe0;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  border: 1px solid #e6d6c2;
+}
+
+.order h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #7a5c48;
+}
+
+.order input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #e6d6c2;
+  border-radius: 5px;
+  background-color: #fff6ee;
+  color: #5b4636;
+}
+
+#sendBtn {
+  width: 100%;
+  padding: 10px;
+  background-color: #d4bfa3;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#sendBtn:hover {
+  background-color: #b89b7b;
+}
+
+/* ======================
+   MODAL GALERI
+====================== */
+.modal {
+  display: none;
+  position: fixed;
+  top:0; left:0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal img {
+  max-width: 80%;
+  border-radius: 10px;
+}
+
+.modal p {
+  margin-top: 10px;
+  color: #fff;
+  text-align: center;
+}
+
+.modal .close {
+  position: absolute;
+  top: 10px; right: 20px;
+  font-size: 2rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+.modal .controls {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.modal .controls button {
+  background-color: #d4bfa3;
+  border: none;
+  padding: 5px 10px;
+  margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.modal .controls button:hover {
+  background-color: #b89b7b;
+}
+
+
+
